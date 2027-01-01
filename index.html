@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZX TOURNAMENT</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#080d1b;
+ color:white;
+ font-family:Arial,sans-serif;
+}
+header{
+ background:#111c35;
+ padding:22px 15px;
+ text-align:center;
+ border-bottom:2px solid #168cff;
+}
+header h1{color:#28a5ff;margin:0}
+header p{color:#b8c9e8}
+nav{
+ display:flex;justify-content:center;
+ flex-wrap:wrap;gap:18px;padding:15px;
+ background:#10182b;
+}
+nav a{color:white;text-decoration:none}
+.hero{text-align:center;padding:45px 15px}
+.hero h2{font-size:30px;color:#26a1ff}
+.btn{
+ background:#168cff;color:white;
+ border:0;padding:13px 22px;
+ border-radius:8px;font-weight:bold;
+ cursor:pointer;
+}
+.card{
+ background:#14213d;
+ margin:18px 15px;padding:22px;
+ border-radius:13px;
+ border:1px solid #24456e;
+}
+h2{color:#35aaff}
+input{
+ width:100%;padding:13px;margin:8px 0;
+ border-radius:7px;border:0;
+}
+footer{text-align:center;padding:25px;color:#9aabc9}
+</style>
+</head>
+<body>
+
+<header>
+<h1>⚡ ZX TOURNAMENT ⚡</h1>
+<p>India's Free Fire Gaming Tournament</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#register">Register</a>
+<a href="#details">Tournament</a>
+<a href="#results">Results</a>
+</nav>
+
+<section class="hero" id="home">
+<h2>WELCOME GAMERS!</h2>
+<p>Show Your Skills. Play Like A Champion!</p>
+<a href="#register">
+<button class="btn">JOIN TOURNAMENT</button>
+</a>
+</section>
+
+<section class="card" id="details">
+<h2>🏆 Tournament Details</h2>
+<p>🎮 Game: Free Fire</p>
+<p>👥 Players: 20</p>
+<p>💰 Entry: Free</p>
+<p>🔥 Mode: Battle Royale</p>
+<p>📢 Match updates will be announced here.</p>
+</section>
+
+<section class="card" id="register">
+<h2>👤 Player Registration</h2>
+<form id="regForm">
+<input id="player" placeholder="Player Name" required>
+<input id="uid" placeholder="Free Fire UID" required>
+<input id="team" placeholder="Team Name" required>
+<button class="btn" type="submit">SUBMIT REGISTRATION</button>
+</form>
+<p id="message"></p>
+</section>
+
+<section class="card" id="results">
+<h2>📊 Match Results</h2>
+<p>Results will be announced after the match.</p>
+<h2>👑 Winners</h2>
+<p>Winner details coming soon!</p>
+</section>
+
+<footer>
+⚡ ZX TOURNAMENT ⚡
+<p>Play Fair • Respect Everyone</p>
+</footer>
+
+<script>
+document.getElementById("regForm").addEventListener("submit",function(e){
+ e.preventDefault();
+ document.getElementById("message").innerText=
+ "Registration demo submitted! Please contact the tournament organizer to confirm.";
+ this.reset();
+});
+</script>
+
+</body>
+</html>
